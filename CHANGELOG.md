@@ -6,6 +6,17 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-21
+
+**Breaking:** requires Medusa 2.25 (`@medusajs/framework ~2.25.0`). On Medusa 2.23, stay on 2.1.1.
+
+### Changed
+
+- Built for Medusa 2.25.1: peer dependencies `@medusajs/admin-sdk`, `@medusajs/dashboard`, `@medusajs/framework` and
+  `@medusajs/medusa` move to `~2.25.0`.
+- Development dependencies updated to their latest versions compatible with Medusa 2.25, including awilix 14, the
+  version Medusa 2.24 moved to.
+
 ## [2.1.1] - 2026-11-24
 
 ### Changed
